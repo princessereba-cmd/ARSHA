@@ -1061,6 +1061,11 @@ header ul .fa-bars {
   .subscribe .white {
     flex-wrap: wrap;
     gap: 30px;
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    padding: 0;
+    margin: 0 auto;
   }
   .subscribe .white .left {
     width: 100%;
@@ -1305,7 +1310,7 @@ header ul .fa-bars {
   height: 40px;
   border-radius: 5px;
 } */
-.join .mono {
+/* .join .mono {
   display: flex;
   position: relative;
   top: 0;
@@ -1337,8 +1342,53 @@ header ul .fa-bars {
   cursor: pointer;
 }
 @media screen and (max-width: 700px) {
+  .join {
+    flex-direction: column;
+    align-items: center;
+  }
   .join .mono {
-    width: 80%;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0;
+  }
+} */
+.join {
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.join .mono {
+  display: flex;
+  border: 1px solid #0dcaf0;
+  border-radius: 30px;
+  overflow: hidden;
+  width: 50%;
+  margin: 0 auto; /* 🔥 This centers it properly */
+}
+
+.join .mono input {
+  padding: 15px 10px;
+  border: none;
+  flex-grow: 1;
+  outline: none;
+  font-size: 16px;
+}
+
+.join .mono button {
+  font-size: 15px;
+  font-weight: 700;
+  color: white;
+  background-color: #0dcaf0;
+  padding: 15px 20px;
+  border: none;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 700px) {
+  .join .mono {
+    width: 100%; /* Full width on mobile */
+    margin: 0 auto; /* Always centered */
   }
 }
 .arsha .move {
